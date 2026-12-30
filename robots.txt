@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stadiumcloudbear44.github.io/gta-4-dxvk-stutter-wrapper-settings-optimizer/sitemap.xml
